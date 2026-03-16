@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Algemene Begraafplaats Hoogen Heuvel — Begraafplaats aan de Lindenstraat in Oss. Netjes onderhouden, rustige omgeving. Open dagelijks 09:00–18:00.">
+  <title>Hoogen Heuvel — Algemene Begraafplaats Oss</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#1C1C1C',
+            ash: '#2A2A2A',
+            slate: '#4A4A4A',
+            stone: '#6B6B6B',
+            mist: '#9B9B9B',
+            silver: '#C8C8C8',
+            fog: '#E8E8E8',
+            ivory: '#F5F5F3',
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'serif'],
+            sans: ['Raleway', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+  <script defer src="https://analytics.code-lieshout.nl/prikkel" data-website-id="c50804ec-bbf3-47cd-9383-47caf0d7f480"></script>
+  <style>
+    body { font-family: 'Raleway', sans-serif; font-weight: 300; }
+    h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 300; }
+    .hero-overlay { background: linear-gradient(180deg, rgba(28,28,28,0.3) 0%, rgba(28,28,28,0.85) 100%); }
+    .photo-card { transition: opacity 0.4s ease; }
+    .photo-card:hover { opacity: 0.85; }
+    .lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:100; justify-content:center; align-items:center; cursor:pointer; }
+    .lightbox.active { display:flex; }
+    .lightbox img { max-width:90vw; max-height:90vh; object-fit:contain; }
+    .divider { width: 40px; height: 1px; background: #9B9B9B; }
+  </style>
+</head>
+<body class="bg-ivory text-charcoal">
+
+  <!-- Navbar -->
+  <nav class="bg-ivory/95 backdrop-blur-sm fixed w-full top-0 z-50 border-b border-fog">
+    <div class="max-w-5xl mx-auto px-6 md:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="cursor-pointer">
+          <span class="font-serif text-xl text-charcoal tracking-wide">Hoogen Heuvel</span>
+        </a>
+        <div class="hidden md:flex items-center gap-10">
+          <a href="#over" class="text-stone text-sm tracking-wider uppercase hover:text-charcoal cursor-pointer transition-colors duration-300">Over</a>
+          <a href="#fotos" class="text-stone text-sm tracking-wider uppercase hover:text-charcoal cursor-pointer transition-colors duration-300">Foto's</a>
+          <a href="#bezoek" class="text-stone text-sm tracking-wider uppercase hover:text-charcoal cursor-pointer transition-colors duration-300">Bezoek</a>
+        </div>
+        <button id="menuBtn" class="md:hidden p-2 cursor-pointer" aria-label="Menu">
+          <svg class="w-5 h-5 text-charcoal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-ivory border-t border-fog">
+      <div class="px-6 py-4 space-y-3">
+        <a href="#over" class="block text-stone text-sm tracking-wider uppercase cursor-pointer">Over</a>
+        <a href="#fotos" class="block text-stone text-sm tracking-wider uppercase cursor-pointer">Foto's</a>
+        <a href="#bezoek" class="block text-stone text-sm tracking-wider uppercase cursor-pointer">Bezoek</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="relative min-h-screen flex items-center justify-center pt-16">
+    <div class="absolute inset-0">
+      <img src="images/google_place_1.jpg" alt="Algemene Begraafplaats Hoogen Heuvel, Oss" class="w-full h-full object-cover grayscale">
+      <div class="hero-overlay absolute inset-0"></div>
+    </div>
+    <div class="relative text-center px-6 py-20">
+      <div class="divider mx-auto mb-8"></div>
+      <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl text-white font-light tracking-wide leading-tight mb-6">
+        Hoogen Heuvel
+      </h1>
+      <p class="text-silver text-lg md:text-xl font-light tracking-wide mb-2">
+        Algemene Begraafplaats
+      </p>
+      <p class="text-mist text-sm tracking-widest uppercase">
+        Oss
+      </p>
+      <div class="divider mx-auto mt-8"></div>
+    </div>
+  </section>
+
+  <!-- Over -->
+  <section id="over" class="py-24 bg-ivory">
+    <div class="max-w-3xl mx-auto px-6 md:px-8 text-center">
+      <div class="divider mx-auto mb-10"></div>
+      <h2 class="font-serif text-3xl md:text-4xl text-charcoal font-light tracking-wide mb-8">Over de begraafplaats</h2>
+      <p class="text-stone leading-loose mb-6">
+        De Algemene Begraafplaats Hoogen Heuvel ligt aan de Lindenstraat in Oss. Een rustige, netjes onderhouden begraafplaats waar nabestaanden hun dierbaren kunnen herdenken.
+      </p>
+      <p class="text-stone leading-loose mb-10">
+        De begraafplaats is dagelijks geopend van 09:00 tot 18:00 uur.
+      </p>
+
+      <div class="grid grid-cols-3 gap-8 mt-12">
+        <div>
+          <div class="text-3xl font-serif text-charcoal font-light">4.7</div>
+          <div class="text-mist text-xs tracking-widest uppercase mt-2">Google rating</div>
+        </div>
+        <div>
+          <div class="text-3xl font-serif text-charcoal font-light">09–18</div>
+          <div class="text-mist text-xs tracking-widest uppercase mt-2">Dagelijks open</div>
+        </div>
+        <div>
+          <div class="text-3xl font-serif text-charcoal font-light">14 0412</div>
+          <div class="text-mist text-xs tracking-widest uppercase mt-2">Telefoon</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Foto's -->
+  <section id="fotos" class="py-24 bg-fog">
+    <div class="max-w-5xl mx-auto px-6 md:px-8">
+      <div class="text-center mb-16">
+        <div class="divider mx-auto mb-8"></div>
+        <h2 class="font-serif text-3xl md:text-4xl text-charcoal font-light tracking-wide">In beeld</h2>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+        <div class="photo-card cursor-pointer overflow-hidden" onclick="openLightbox(this)">
+          <img src="images/google_place_1.jpg" alt="Hoogen Heuvel begraafplaats" class="w-full h-48 md:h-64 object-cover grayscale" loading="lazy">
+        </div>
+        <div class="photo-card cursor-pointer overflow-hidden" onclick="openLightbox(this)">
+          <img src="images/google_place_2.jpg" alt="Graven en paden" class="w-full h-48 md:h-64 object-cover grayscale" loading="lazy">
+        </div>
+        <div class="photo-card cursor-pointer overflow-hidden" onclick="openLightbox(this)">
+          <img src="images/google_place_3.jpg" alt="Begraafplaats omgeving" class="w-full h-48 md:h-64 object-cover grayscale" loading="lazy">
+        </div>
+        <div class="photo-card cursor-pointer overflow-hidden" onclick="openLightbox(this)">
+          <img src="images/google_place_4.jpg" alt="Hoogen Heuvel Oss" class="w-full h-48 md:h-64 object-cover grayscale" loading="lazy">
+        </div>
+        <div class="photo-card cursor-pointer overflow-hidden md:col-span-2" onclick="openLightbox(this)">
+          <img src="images/google_place_5.jpg" alt="Overzicht begraafplaats" class="w-full h-48 md:h-64 object-cover grayscale" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="py-24 bg-ivory">
+    <div class="max-w-3xl mx-auto px-6 md:px-8">
+      <div class="text-center mb-16">
+        <div class="divider mx-auto mb-8"></div>
+        <h2 class="font-serif text-3xl md:text-4xl text-charcoal font-light tracking-wide">Bezoekers</h2>
+      </div>
+      <div class="space-y-10">
+        <div class="text-center">
+          <p class="text-stone italic leading-relaxed mb-4">"Wordt netjes onderhouden"</p>
+          <p class="text-mist text-xs tracking-widest uppercase">Hannie Govers</p>
+        </div>
+        <div class="divider mx-auto"></div>
+        <div class="text-center">
+          <p class="text-stone italic leading-relaxed mb-4">"Mijn foto's van Google Maps zijn gebruikt voor de website. Wat leuk, een hele eer"</p>
+          <p class="text-mist text-xs tracking-widest uppercase">Marijke Laheij</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bezoek -->
+  <section id="bezoek" class="py-24 bg-charcoal text-silver">
+    <div class="max-w-5xl mx-auto px-6 md:px-8">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <div class="divider mb-8" style="background:#6B6B6B"></div>
+          <h2 class="font-serif text-3xl md:text-4xl text-white font-light tracking-wide mb-10">Bezoekgegevens</h2>
+          <div class="space-y-6">
+            <div>
+              <p class="text-mist text-xs tracking-widest uppercase mb-1">Adres</p>
+              <p class="text-silver">Lindenstraat, 5342 XJ Oss</p>
+            </div>
+            <div>
+              <p class="text-mist text-xs tracking-widest uppercase mb-1">Openingstijden</p>
+              <p class="text-silver">Dagelijks 09:00 – 18:00</p>
+            </div>
+            <div>
+              <p class="text-mist text-xs tracking-widest uppercase mb-1">Telefoon</p>
+              <a href="tel:140412" class="text-silver hover:text-white cursor-pointer transition-colors duration-300">14 0412</a>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Algemene+Begraafplaats+Hoogen+Heuvel+Oss" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-stone text-silver hover:text-white hover:border-silver px-6 py-3 mt-10 text-sm tracking-wider uppercase cursor-pointer transition-all duration-300">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Route plannen
+          </a>
+        </div>
+        <div class="overflow-hidden">
+          <iframe
+            src="https://maps.google.com/maps?q=Algemene+Begraafplaats+Hoogen+Heuvel+Lindenstraat+Oss&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="350" style="border:0; filter: grayscale(1);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Locatie Hoogen Heuvel"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal border-t border-ash py-10">
+    <div class="max-w-5xl mx-auto px-6 md:px-8 text-center">
+      <p class="text-stone text-xs tracking-widest uppercase mb-4">Algemene Begraafplaats Hoogen Heuvel · Oss</p>
+      <p class="text-ash text-xs">Gebouwd door <a href="https://www.code-lieshout.nl" class="text-stone hover:text-silver cursor-pointer transition-colors duration-300">Code Lieshout</a></p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Vergroot" style="filter: grayscale(1);">
+  </div>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function() { document.getElementById('mobileMenu').classList.toggle('hidden'); });
+    function openLightbox(el) { const img=el.querySelector('img'); document.getElementById('lightboxImg').src=img.src; document.getElementById('lightboxImg').alt=img.alt; document.getElementById('lightbox').classList.add('active'); }
+    function closeLightbox() { document.getElementById('lightbox').classList.remove('active'); }
+    document.addEventListener('keydown', function(e) { if(e.key==='Escape') closeLightbox(); });
+    document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', function(e) { e.preventDefault(); const t=document.querySelector(this.getAttribute('href')); if(t){t.scrollIntoView({behavior:'smooth',block:'start'}); document.getElementById('mobileMenu').classList.add('hidden');} }); });
+  </script>
+</body>
+</html>
